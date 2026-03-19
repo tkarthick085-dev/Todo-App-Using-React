@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark {
+  background: #222;
+  color: #eee;
+}
+
+.container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark .container {
+  background: #333;
+  color: #eee;
+}
+
+h1 {
+  text-align: center;
+}
+
+.dark-mode-btn {
+  display: block;
+  margin: 0 auto 1rem;
+  background: #555;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.dark-mode-btn:hover {
+  background: #0070f3;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+input {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  background: #0070f3;
+  color: #fff;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #0051a3;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  align-items: center;
+}
+
+.todo-actions button {
+  margin-left: 0.3rem;
+}
+
+.done {
+  text-decoration: line-through;
+  cursor: pointer;
+}
+
+.filter-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  justify-content: center;
+}
+
+.filter-group button {
+  background: #ccc;
+  color: #000;
+  padding: 0.4rem 0.8rem;
+}
+
+.filter-group button.active {
+  background: #0070f3;
+  color: #fff;
+}
